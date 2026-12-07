@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Painel Admin | Hot Wheels</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <span>⚙️ Painel administrativo</span>
+    <a href="index.html">Ver loja</a>
+  </header>
+
+  <div class="admin" id="tela-login">
+    <div class="box" style="max-width:360px;margin:60px auto;">
+      <h2>Entrar</h2>
+      <form id="form-login">
+        <label>Senha
+          <input type="password" id="senha" required>
+        </label>
+        <button type="submit">Entrar</button>
+        <div class="msg" id="msg-login"></div>
+      </form>
+    </div>
+  </div>
+
+  <div class="admin" id="tela-painel" style="display:none">
+    <div class="painel">
+
+      <div class="box">
+        <h2 id="titulo-form">Novo carrinho</h2>
+        <form id="form-carro">
+          <input type="hidden" name="id" id="id">
+
+          <label>Nome do modelo *
+            <input name="nome" required placeholder="Ex: Nissan Skyline GT-R R34">
+          </label>
+
+          <label>Preço (R$) *
+            <input name="preco" type="number" step="0.01" min="0" required>
+          </label>
+
+          <label>Estado (condição)
+            <select name="condicao">
+              <option>Lacrado</option>
+              <option>Aberto</option>
+              <option>Usado</option>
+              <option>Loose</option>
+            </select>
+          </label>
+
+          <label>Situação
+            <select name="situacao">
+              <option value="disponivel">Disponível</option>
+              <option value="reservado">Reservado</option>
+              <option value="vendido">Vendido</option>
+            </select>
+          </label>
+
+          <label>Descrição
+            <textarea name="descricao" rows="3"></textarea>
+          </label>
+
+          <label>Fotos (de 2 a 3) *
+            <input name="fotos" type="file" accept="image/jpeg,image/png,image/webp" multiple>
+          </label>
+          <div class="hint" id="dica-fotos">Ao editar, deixe vazio para manter as fotos atuais.</div>
+
+          <button type="submit" id="btn-salvar">Cadastrar</button>
+          <button type="button" class="secundario" id="btn-cancelar" style="display:none">Cancelar edição</button>
+          <div class="msg" id="msg-form"></div>
+        </form>
+      </div>
+
+      <div class="box">
+        <h2>Carrinhos cadastrados</h2>
+        <table>
+          <thead>
+            <tr><th>Foto</th><th>Código</th><th>Modelo</th><th>Preço</th><th>Situação</th><th></th></tr>
+          </thead>
+          <tbody id="lista"></tbody>
+        </table>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="admin.js"></script>
+</body>
+</html>

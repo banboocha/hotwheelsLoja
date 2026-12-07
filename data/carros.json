@@ -1,0 +1,19 @@
+{
+  "proximoId": 2,
+  "carros": [
+    {
+      "id": 1,
+      "codigo": "HW-0001",
+      "nome": "skyline azul",
+      "preco": 50,
+      "condicao": "Lacrado",
+      "situacao": "disponivel",
+      "descricao": "Integrante da série Nissan Skyline GT-R da Hot Wheels, a miniatura é adequada para colecionadores e entusiastas de carros japoneses de perfil esportivo. A idade mínima recomendada é de 3 anos.\r\n\r\nO formato compacto favorece o uso em coleções temáticas, montagem de cenários e exposição em espaços reduzidos. É uma peça que une apelo visual e praticidade, mantendo o estilo para ser apreciada no dia a dia.\r\n\r\nO Hot Wheels Skyline GT-R 2026 1:64 entrega um visual fiel ao espírito do modelo e um acabamento voltado para coleção e exibição.",
+      "fotos": [
+        "/uploads/a5896aae-c999-4c71-979d-3f25d9b25fa3.webp",
+        "/uploads/bf5b9e8a-fdc9-42b6-94f8-449558582446.webp"
+      ],
+      "criadoEm": "2026-12-07T17:43:31.373Z"
+    }
+  ]
+}
